@@ -47,6 +47,7 @@
 - [svg2svs](https://github.com/Ellogon/svg2svs/) - Generate checkerboard and build multi-layer pyramidal SVS files from SVG images.
 - [tifffile](https://github.com/cgohlke/tifffile/) - Read and write TIFF-like files used in bioimaging.
 - [WholeSlideData](https://github.com/DIAGNijmegen/pathology-whole-slide-data/) - Batch iterator that enables fast, efficient and easy patch sampling.
+- [wsidicom](https://github.com/imi-bigpicture/wsidicom/) - Python package for reading DICOM WSI file sets.
 
 ### Machine Learning
 
