@@ -179,6 +179,7 @@
 - [SegPC](https://segpc-2021.grand-challenge.org/) - Segmentation of multiple myeloma in Plasma Cells.
 - [TIGER](https://tiger.grand-challenge.org/) - Fully automated assessment of tumor-infiltrating lymphocytes (TILs) in H&E breast cancer slides.
 - [TUPAC16](https://tupac.grand-challenge.org/) - TUmor Proliferation Assessment.
+- [UNICORN](https://unicorn.grand-challenge.org/) - Benchmarking vision-language foundation models in pathology and radiology.
 - [WSSS4LUAD](https://wsss4luad.grand-challenge.org/) - Weakly-supervised tissue semantic segmentation for lung adenocarcinoma.
 
 ### Datasets
