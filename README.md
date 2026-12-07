@@ -3,7 +3,7 @@
 ## Contents
 
 - [Software](#software)
-  - [Assistant](#assistant) 
+  - [Assistant](#assistant)
   - [Image Analysis](#image-analysis)
   - [Image IO](#image-io)
   - [Machine Learning](#machine-learning)
@@ -24,12 +24,12 @@
 
 ### Assistant
 
-- [Digital Pathology Assistant](https://chatgpt.com/g/g-L1IbnIIVt-digital-pathology-assistant-v3-0) - Specify your requirements in plain english and I'll provide PathML and Python code for your use-case.
+- [Digital Pathology Assistant](https://chatgpt.com/g/g-L1IbnIIVt-digital-pathology-assistant-v3-0) - Specify your requirements in plain English and I'll provide PathML and Python code for your use-case.
 
 ### Image Analysis
 
 - [CellPilot](https://github.com/philippendres/CellPilot/) - A unified approach to automatic and interactive segmentation in histopathology.
-- [GrandQC](https://github.com/cpath-ukk/grandqc/) - A comprehensive solution to quality control problem in digital pathology.
+- [GrandQC](https://github.com/cpath-ukk/grandqc/) - A comprehensive solution to the quality control problem in digital pathology.
 - [HistomicsTK](https://github.com/DigitalSlideArchive/HistomicsTK/) - Toolkit for the analysis of digital pathology images.
 - [HistoQC](https://github.com/choosehappy/HistoQC/) - Quality control tools for digital pathology.
 - [InstanSeg](https://github.com/instanseg/instanseg/) - Cell and nucleus segmentation pipeline for fluorescence and brightfield microscopy images.
@@ -41,20 +41,20 @@
 
 ### Image IO
 
-- [Bio-Formats](https://github.com/ome/bioformats/) - Java software tool for reading and writing microscopy image using standardized, open formats.
+- [Bio-Formats](https://github.com/ome/bioformats/) - Java software tool for reading and writing microscopy images using standardized, open formats.
 - [compay-syntax](https://github.com/jgamper/compay-syntax/) - Tissue mask and tiling pipeline.
 - [cuCIM](https://github.com/rapidsai/cucim/) - NVIDIA's accelerated computer vision and image processing software library for multidimensional images.
 - [libvips](https://www.libvips.org/) - A fast image processing library with low memory needs.
 - [NGFF-Converter](https://github.com/glencoesoftware/NGFF-Converter/) - GUI application for conversion of bioimage formats into OME-NGFF or OME-TIFF.
 - [OpenSlide](https://openslide.org/) - Provides a simple C interface with Python bindings to read WSIs in multiple formats.
 - [svg2svs](https://github.com/Ellogon/svg2svs/) - Generate checkerboard and build multi-layer pyramidal SVS files from SVG images.
-- [tifffile](https://github.com/cgohlke/tifffile/) - Read and write TIFF-like files using in bioimaging.
+- [tifffile](https://github.com/cgohlke/tifffile/) - Read and write TIFF-like files used in bioimaging.
 - [WholeSlideData](https://github.com/DIAGNijmegen/pathology-whole-slide-data/) - Batch iterator that enables fast, efficient and easy patch sampling.
 
 ### Machine Learning
 
 - [AESTETIK](https://github.com/ratschlab/aestetik/) - Representation learning for spatial transcriptomics using autoencoders with topology and histology image knowledge.
-- [DLUP](https://github.com/nki-ai/dlup/) - Deep learning utilities for pathology.
+- [DLUP](https://github.com/NKI-AI/dlup/) - Deep learning utilities for pathology.
 - [ENACT](https://github.com/Sanofi-Public/enact-pipeline/) - End-to-end analysis and cell type annotation for Visium HD slides.
 - [eva](https://github.com/kaiko-ai/eva/) - Evaluation framework for oncology foundation models.
 - [FlashDeconv](https://github.com/cafferychen777/flashdeconv/) - High-performance spatial transcriptomics deconvolution for cell type mapping using structure-preserving randomized sketching.
@@ -84,18 +84,16 @@
 - [HistoSegNet](https://github.com/lyndonchan/hsn_v1/) - Semantic segmentation of histological tissue type in WSIs.
 - [HMIL](https://github.com/ChengJin-git/HMIL/) - Hierarchical multi-instance learning for fine-grained WSI classification.
 - [HoVer-Net](https://github.com/vqdang/hover_net/) - Simultaneous segmentation and classification of nuclei in multi-tissue histology images.
-- [LongViT](https://github.com/microsoft/torchscale/blob/main/examples/longvit/) - Vision Transformer that can process gigapixel images in an end-to-end manner.
 - [MCAT](https://github.com/mahmoodlab/MCAT/) - Multimodal co-attention transformer for survival prediction in gigapixel WSIs.
 - [MMP](https://github.com/mahmoodlab/MMP/) - Multimodal prototyping for cancer survival prediction.
 - [MSINet](https://github.com/rikiyay/MSINet/) - Deep learning model for the prediction of microsatellite instability in colorectal cancer.
-- [PANTHER](https://github.com/mahmoodlab/Panther/) - Morphological prototyping for unsupervised slide representation learning in computational pathology.
+- [PANTHER](https://github.com/mahmoodlab/PANTHER/) - Morphological prototyping for unsupervised slide representation learning in computational pathology.
 - [Patch-GCN](https://github.com/mahmoodlab/Patch-GCN/) - WSI are 2D point clouds: Context-aware survival prediction using patch-based graph convolutional networks.
 - [RSP](https://github.com/srinidhiPY/SSL_CR_Histo/) - Self-supervised driven consistency training for annotation efficient histopathology image analysis.
 - [Snuffy](https://github.com/jafarinia/snuffy/) - Efficient WSI classifier.
 - [SparseConvMIL](https://github.com/MarvinLer/SparseConvMIL/) - Sparse convolutional context-aware multiple instance learning for WSI classification.
 - [StainGAN](https://github.com/xtarx/StainGAN/) - Stain style transfer for digital histological images.
 - [stainlib](https://github.com/sebastianffx/stainlib/) - Augmentation & normalization of H&E images.
-- [StainTools](https://github.com/Peter554/StainTools/) - Tools for tissue image stain normalisation and augmentation.
 - [StarDist](https://github.com/stardist/stardist/) - Object detection with star-convex shapes.
 - [TANGLE](https://github.com/mahmoodlab/TANGLE/) - Transcriptomics-guided slide representation learning in computational pathology.
 - [TCGA segmentation](https://github.com/MarvinLer/tcga_segmentation/) - Weakly supervised multiple instance learning histopathological tumor segmentation.
@@ -107,7 +105,7 @@
 - [BiomedCLIP](https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/) - Multimodal biomedical foundation model pretrained from fifteen million scientific image-text pairs.
 - [CONCH](https://github.com/mahmoodlab/CONCH/) - Vision-language foundation model for computational pathology.
 - [DeepSpot-M](https://github.com/ratschlab/DeepSpotM/) - Multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology.
-- [Hibou](https://github.com/HistAI/hibou/) - A family of foundational vision transformers for pathology.
+- [Hibou](https://github.com/histai/hibou/) - A family of foundational vision transformers for pathology.
 - [HIPT](https://github.com/mahmoodlab/HIPT/) - Scaling vision transformers to gigapixel images via hierarchical self-supervised learning.
 - [H-optimus](https://github.com/bioptimus/releases/tree/main/models/h-optimus/v0/) - Foundation model for histology.
 - [KEEP](https://github.com/MAGIC-AI4Med/KEEP/) - A Knowledge-enhanced pathology vision-language foundation model for cancer diagnosis.
@@ -135,9 +133,9 @@
 - [Cytomine](https://doc.cytomine.org/) - Collaborative analysis of WSIs.
 - [DigiPathAI](https://github.com/haranrk/DigiPathAI/) - Tool to visualize gigantic pathology images and use AI to segment cancer cells and present as an overlay.
 - [HistomicsUI](https://github.com/DigitalSlideArchive/HistomicsUI/) - Web interface to visualize WSI and manage annotations.
-- [slim](https://github.com/ImagingDataCommons/slim/) - Interoperable web-based slide microscopy viewer and annotation tool.
 - [QuickAnnotator](https://github.com/choosehappy/QuickAnnotator/) - Model assisted tool for rapid annotation of WSIs.
 - [QuPath](https://qupath.github.io/) - Java application that enables researchers and pathologists to visualize, analyze and annotate WSIs.
+- [slim](https://github.com/ImagingDataCommons/slim/) - Interoperable web-based slide microscopy viewer and annotation tool.
 
 ### Viewer (Free)
 
@@ -167,8 +165,8 @@
 - [LEOPARD](https://leopard.grand-challenge.org/leopard/) - LEarning biOchemical Prostate cAncer Recurrence from histopathology sliDes.
 - [LYSTO](https://lysto.grand-challenge.org/) - LYmphocytes aSsessment hackathOn in immunohistochemically stained tissue sections.
 - [LYON19](https://lyon19.grand-challenge.org/) - LYmphocyte detectiON in IHC stained specimens.
-- [MIDOG 2021](https://imig.science/midog2021/) - MItosis DOmain Generalization on tissue preparation and image acquisition.
-- [MIDOG 2022](https://imig.science/midog/) - MItosis DOmain Generalization on tissue types.
+- [MIDOG 2021](https://midog2021.grand-challenge.org/) - MItosis DOmain Generalization on tissue preparation and image acquisition.
+- [MIDOG 2022](https://midog2022.grand-challenge.org/) - MItosis DOmain Generalization on tissue types.
 - [MITOS-ATYPIA-14](https://mitos-atypia-14.grand-challenge.org/) - Detection of mitosis and evaluation of nuclear atypia score.
 - [MONKEY](https://monkey.grand-challenge.org/) - Machine-learning for Optimal detection of iNflammatory cells in the KidnEY.
 - [MoNuSAC](https://monusac-2020.grand-challenge.org/) - Multi-Organ NUclei Segmentation And Classification.
@@ -190,21 +188,21 @@
 - [BCSS](https://bcsegmentation.grand-challenge.org/) - Breast Cancer Semantic Segmentation.
 - [BRACS](https://www.bracs.icar.cnr.it/) - BReAst Carcinoma Subtyping.
 - [CATCH](https://www.cancerimagingarchive.net/collection/catch/) - CAnine cuTaneous Cancer Histology dataset.
-- [CRC](https://zenodo.org/record/1214456/) - 100,000 histological images of human colorectal cancer and healthy tissue.
+- [CRC](https://zenodo.org/records/1214456) - 100,000 histological images of human colorectal cancer and healthy tissue.
 - [CryoNuSeg](https://github.com/masih4/CryoNuSeg/) - Nuclei segmentation of cryosectioned H&E-stained histological images.
 - [H2T](https://github.com/vqdang/H2T/) - Handcrafted Histological Transformer for unsupervised representation of WSIs.
-- [HEST](https://github.com/mahmoodlab/hest/) - Bringing spatial transcriptomics and histopathology together.
+- [HEST](https://github.com/mahmoodlab/HEST/) - Bringing spatial transcriptomics and histopathology together.
 - [LC25000](https://github.com/tampapath/lung_colon_image_set/) - Lung and colon cancer histopathological image dataset.
-- [LyNSeC](https://zenodo.org/records/8065174/) - Lymphoma nuclear segmentation and classification dataset.
+- [LyNSeC](https://zenodo.org/records/8065174) - Lymphoma nuclear segmentation and classification dataset.
 - [MHIST](https://bmirds.github.io/MHIST/) - Minimalist histopathology image analysis dataset.
 - [MS-SCC](https://github.com/DeepMicroscopy/MultiScanner_SCC/) - Multi-scanner squamous cell carcinoma dataset.
-- [NuInsSeg](https://www.kaggle.com/datasets/ipateam/nuinsseg/) - A fully annotated dataset for nuclei instance segmentation in H&E-stained histological images.
 - [NuCLS](https://sites.google.com/view/nucls/home/) - A scalable crowdsourcing approach & dataset for nucleus classification, localization and segmentation in breast cancer.
-- [OCELOT](https://lunit-io.github.io/research/publications/ocelot/) - Overlapped cell on tissue dataset for histopathology.
+- [NuInsSeg](https://www.kaggle.com/datasets/ipateam/nuinsseg/) - A fully annotated dataset for nuclei instance segmentation in H&E-stained histological images.
 - [OBR](https://www.cancerimagingarchive.net/collection/ovarian-bevacizumab-response/) - Ovarian Bevacizumab Response: a dataset of histopathological WSIs for classification of treatment effectiveness to ovarian cancer.
+- [OCELOT](https://lunit-io.github.io/research/publications/ocelot/) - Overlapped cell on tissue dataset for histopathology.
 - [PanNuke](https://warwick.ac.uk/fac/cross_fac/tia/data/pannuke/) - Dataset for nuclei instance segmentation and classification.
 - [PCAM](https://github.com/basveeling/pcam/) - PatchCamelyon provides a new benchmark for machine learning models akin to CIFAR-10 and MNIST.
-- [TCGA](https://www.cancer.gov/ccg/research/genome-sequencing/tcga/) - The Cancer Genome Atlas is a landmark cancer genomics program that molecularly characterized over 20,000 primary cancer and matched normal samples spanning 33 cancer types.
+- [TCGA](https://www.cancer.gov/about-nci/organization/dcb/research-programs/past-programs/tcga/) - The Cancer Genome Atlas is a landmark cancer genomics program that molecularly characterized over 20,000 primary cancer and matched normal samples spanning 33 cancer types.
 - [UNITOPATHO](https://github.com/EIDOSLAB/UNITOPATHO/) - A labeled histopathological dataset for colorectal polyps classification and adenoma dysplasia grading.
 - [UNMaSk](https://github.com/pathdata/UNMaSk/) - Unmasking the immune microecology of ductal carcinoma in situ.
 
@@ -225,7 +223,7 @@
 - [wolflein2023good](https://github.com/georg-wolflein/good-features/) - A Good Feature Extractor Is All You Need for Weakly Supervised Pathology Slide Classification.
 - [vaidya2024demographic](https://github.com/mahmoodlab/CPATH_demographics/) - Demographic bias in misdiagnosis by computational pathology models.
 - [breen2024ovarian](https://github.com/scjjb/Ovarian_Features/) - Histopathology foundation models enable accurate ovarian cancer subtype classification.
-- [matous2024latent](https://github.com/MatousE/rot-invariance-analysis/) - Are the latent representations of foundation models for pathology invarient to rotation?
+- [matous2024latent](https://github.com/MatousE/rot-invariance-analysis/) - Are the latent representations of foundation models for pathology invariant to rotation?
 
 ### Repositories
 
