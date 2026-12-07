@@ -40,6 +40,7 @@
 - [Bio-Formats](https://github.com/ome/bioformats/) - Java software tool for reading and writing microscopy images using standardized, open formats.
 - [compay-syntax](https://github.com/jgamper/compay-syntax/) - Tissue mask and tiling pipeline.
 - [cuCIM](https://github.com/rapidsai/cucim/) - NVIDIA's accelerated computer vision and image processing software library for multidimensional images.
+- [fastslide](https://github.com/NKI-AI/fastslide/) - C++ WSI reader with native Python bindings.
 - [libvips](https://www.libvips.org/) - A fast image processing library with low memory needs.
 - [NGFF-Converter](https://github.com/glencoesoftware/NGFF-Converter/) - GUI application for conversion of bioimage formats into OME-NGFF or OME-TIFF.
 - [OpenSlide](https://openslide.org/) - Provides a simple C interface with Python bindings to read WSIs in multiple formats.
