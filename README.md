@@ -175,6 +175,7 @@
 - [LYON19](https://lyon19.grand-challenge.org/) - LYmphocyte detectiON in IHC stained specimens.
 - [MIDOG 2021](https://midog2021.grand-challenge.org/) - MItosis DOmain Generalization on tissue preparation and image acquisition.
 - [MIDOG 2022](https://midog2022.grand-challenge.org/) - MItosis DOmain Generalization on tissue types.
+- [MIDOG 2025](https://midog2025.grand-challenge.org/) - MItosis DOmain Generalization with atypical mitosis classification.
 - [MITOS-ATYPIA-14](https://mitos-atypia-14.grand-challenge.org/) - Detection of mitosis and evaluation of nuclear atypia score.
 - [MONKEY](https://monkey.grand-challenge.org/) - Machine-learning for Optimal detection of iNflammatory cells in the KidnEY.
 - [MoNuSAC](https://monusac-2020.grand-challenge.org/) - Multi-Organ NUclei Segmentation And Classification.
