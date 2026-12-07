@@ -150,6 +150,7 @@
 - [CAMELYON16](https://camelyon16.grand-challenge.org/) - Cancer metastasis detection in lymph node.
 - [CAMELYON17](https://camelyon17.grand-challenge.org/) - Building on CAMELYON16 by moving from slide level analysis to patient level analysis.
 - [CellSeg](https://neurips22-cellseg.grand-challenge.org/) - Cell segmentation in multi-modality high-resolution microscopy images.
+- [CHIMERA](https://chimera.grand-challenge.org/) - Multimodal recurrence prediction integrating pathology, radiology and transcriptomics.
 - [CoNIC](https://conic-challenge.grand-challenge.org/) - Colon Nuclei Identification and Counting.
 - [DigestPath 2019](https://digestpath2019.grand-challenge.org/) - Digestive-system pathological detection and segmentation.
 - [ENDO-AID](https://endo-aid.grand-challenge.org/) - Endometrial carcinoma detection in pipelle biopsies.
