@@ -113,6 +113,7 @@
 - [Hibou](https://github.com/histai/hibou/) - A family of foundational vision transformers for pathology.
 - [HIPT](https://github.com/mahmoodlab/HIPT/) - Scaling vision transformers to gigapixel images via hierarchical self-supervised learning.
 - [H-optimus-0](https://huggingface.co/bioptimus/H-optimus-0/) - Foundation model for histology trained on more than 500,000 WSIs.
+- [H-optimus-1](https://huggingface.co/bioptimus/H-optimus-1/) - Foundation model for histology trained on more than 1 million WSIs.
 - [KEEP](https://github.com/MAGIC-AI4Med/KEEP/) - A Knowledge-enhanced pathology vision-language foundation model for cancer diagnosis.
 - [MUSK](https://github.com/lilab-stanford/MUSK/) - A vision-language foundation model for precision oncology.
 - [OpenMidnight](https://github.com/MedARC-AI/OpenMidnight/) - Fully open-source replication of the Midnight pathology foundation model.
