@@ -106,6 +106,7 @@
 - [H-optimus](https://github.com/bioptimus/releases/tree/main/models/h-optimus/v0/) - Foundation model for histology.
 - [KEEP](https://github.com/MAGIC-AI4Med/KEEP/) - A Knowledge-enhanced pathology vision-language foundation model for cancer diagnosis.
 - [MUSK](https://github.com/lilab-stanford/MUSK/) - A vision-language foundation model for precision oncology.
+- [OpenMidnight](https://github.com/MedARC-AI/OpenMidnight/) - Fully open-source replication of the Midnight pathology foundation model.
 - [PathDino](https://kimialabmayo.github.io/PathDino-Page/) - Rotation-agnostic image representation learning for digital pathology.
 - [Path Foundation](https://huggingface.co/google/path-foundation/) - Embedding model for efficiently building AI for histopathology applications.
 - [PathoDuet](https://github.com/openmedlab/PathoDuet/) - Foundation models for pathological slide analysis of H&E and IHC stains.
