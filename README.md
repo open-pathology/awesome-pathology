@@ -121,6 +121,7 @@
 - [Path Foundation](https://huggingface.co/google/path-foundation/) - Embedding model for efficiently building AI for histopathology applications.
 - [PathoDuet](https://github.com/openmedlab/PathoDuet/) - Foundation models for pathological slide analysis of H&E and IHC stains.
 - [Phikon](https://huggingface.co/owkin/phikon/) - Scaling self-supervised learning for histopathology with masked image modeling.
+- [Phikon-v2](https://huggingface.co/owkin/phikon-v2/) - Self-supervised vision transformer trained on 450M tiles from 60K public WSIs.
 - [Prov-GigaPath](https://github.com/prov-gigapath/prov-gigapath/) - A whole-slide foundation model for digital pathology from real-world data.
 - [ROAM](https://github.com/whiteyunjie/ROAM/) - A transformer-based weakly supervised computational pathology method for clinical-grade diagnosis and molecular state revelation of gliomas.
 - [TITAN](https://github.com/mahmoodlab/TITAN/) - Multimodal whole slide foundation model for pathology.
