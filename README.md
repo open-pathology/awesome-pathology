@@ -82,6 +82,7 @@
 - [DT-MIL](https://github.com/yfzon/DT-MIL/) - Deformable transformer for multi-instance learning on histopathological image.
 - [FrOoDo](https://github.com/MECLabTUDA/FrOoDo/) - Framework for out of distribution detection.
 - [fseg](https://github.com/deepathology/fseg/) - Unsupervised semantic segmentation for pathology by factorizing foundation model features.
+- [GigaTIME](https://github.com/prov-gigatime/GigaTIME/) - Generates virtual multiplex immunofluorescence from H&E for tumor microenvironment modeling.
 - [HistoGPT](https://github.com/marrlab/HistoGPT/) - Generating highly accurate histopathology reports from whole slide images.
 - [HistoSegNet](https://github.com/lyndonchan/hsn_v1/) - Semantic segmentation of histological tissue type in WSIs.
 - [HMIL](https://github.com/ChengJin-git/HMIL/) - Hierarchical multi-instance learning for fine-grained WSI classification.
