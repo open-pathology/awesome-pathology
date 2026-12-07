@@ -130,7 +130,7 @@
 ### Viewer
 
 - [ASAP](https://computationalpathologygroup.github.io/ASAP/) - Desktop application for visualizing, annotating and automatically analyzing WSIs.
-- [Cytomine](https://doc.cytomine.org/) - Collaborative analysis of WSIs.
+- [Cytomine](https://github.com/cytomine/cytomine/) - Collaborative analysis of WSIs.
 - [DigiPathAI](https://github.com/haranrk/DigiPathAI/) - Tool to visualize gigantic pathology images and use AI to segment cancer cells and present as an overlay.
 - [HistomicsUI](https://github.com/DigitalSlideArchive/HistomicsUI/) - Web interface to visualize WSI and manage annotations.
 - [QuickAnnotator](https://github.com/choosehappy/QuickAnnotator/) - Model assisted tool for rapid annotation of WSIs.
