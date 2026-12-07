@@ -66,6 +66,7 @@
 - [BEPH](https://github.com/Zhcyoung/BEPH/) - BEiT-based model pre-training on WSIs.
 - [Cell-DETR](https://github.com/ChristophReich1996/Cell-DETR/) - Attention-based transformers for instance segmentation of cells in microstructures.
 - [CellViT](https://github.com/TIO-IKIM/CellViT/) - Vision transformers for precise cell segmentation and classification.
+- [CellViT++](https://github.com/TIO-IKIM/CellViT-plus-plus/) - Adaptive cell segmentation and classification using foundation models.
 - [Cerberus](https://github.com/TissueImageAnalytics/cerberus/) - Multi-task learning enables simultaneous histology image segmentation and classification.
 - [CLAM](https://github.com/mahmoodlab/CLAM/) - Data-efficient and weakly supervised computational pathology on WSI.
 - [DeepLIIF](https://github.com/nadeemlab/DeepLIIF/) - Deep-learning inferred multiplex immunofluorescence for immunohistochemical image quantification.
