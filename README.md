@@ -57,6 +57,7 @@
 - [MHIM-MIL](https://github.com/DearCaat/MHIM-MIL/) - Multiple instance learning framework with masked hard instance mining for WSI classification.
 - [nuclei.io](https://github.com/huangzhii/nuclei.io/) - Human-in-the-loop active learning framework for pathology image analysis.
 - [PathML](https://github.com/Dana-Farber-AIOS/pathml/) - Tools for computational pathology.
+- [PathoROB](https://github.com/bifold-pathomics/PathoROB/) - Benchmark for the robustness of pathology foundation models to medical center differences.
 - [Slideflow](https://slideflow.dev/) - Python package that provides a unified API for building and testing deep learning models for histopathology.
 - [Trident](https://github.com/mahmoodlab/TRIDENT/) - Toolkit for large-scale WSI processing.
 
