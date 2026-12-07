@@ -3,7 +3,6 @@
 ## Contents
 
 - [Software](#software)
-  - [Assistant](#assistant)
   - [Image Analysis](#image-analysis)
   - [Image IO](#image-io)
   - [Machine Learning](#machine-learning)
@@ -21,10 +20,6 @@
   - [Repositories](#repositories)
 
 ## Software
-
-### Assistant
-
-- [Digital Pathology Assistant](https://chatgpt.com/g/g-L1IbnIIVt-digital-pathology-assistant-v3-0) - Specify your requirements in plain English and I'll provide PathML and Python code for your use-case.
 
 ### Image Analysis
 
@@ -140,7 +135,7 @@
 ### Viewer (Free)
 
 - [Aperio ImageScope](https://www.leicabiosystems.com/en-ca/digital-pathology/manage/aperio-imagescope/) - Freely downloadable software for viewing WSIs. Windows only.
-- [PathPresenter](https://www.pathpresenter.com/) - A complete enterprise workflow platform built by pathologists.
+- [PathPresenter Public](https://www.pathpresenter.com/public/) - Free pathology education platform with interactive WSIs.
 
 ## Data
 
