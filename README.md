@@ -98,6 +98,7 @@
 ### Foundation Model
 
 - [BiomedCLIP](https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/) - Multimodal biomedical foundation model pretrained from fifteen million scientific image-text pairs.
+- [CHIEF](https://github.com/hms-dbmi/CHIEF/) - Clinical histopathology imaging evaluation foundation model for cancer diagnosis and prognosis.
 - [CONCH](https://github.com/mahmoodlab/CONCH/) - Vision-language foundation model for computational pathology.
 - [DeepSpot-M](https://github.com/ratschlab/DeepSpotM/) - Multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology.
 - [Hibou](https://github.com/histai/hibou/) - A family of foundational vision transformers for pathology.
