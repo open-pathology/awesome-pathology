@@ -28,6 +28,7 @@
 - [HistomicsTK](https://github.com/DigitalSlideArchive/HistomicsTK/) - Toolkit for the analysis of digital pathology images.
 - [HistoQC](https://github.com/choosehappy/HistoQC/) - Quality control tools for digital pathology.
 - [InstanSeg](https://github.com/instanseg/instanseg/) - Cell and nucleus segmentation pipeline for fluorescence and brightfield microscopy images.
+- [LazySlide](https://github.com/rendeirolab/LazySlide/) - Accessible and interoperable WSI analysis in Python.
 - [PatchSorter](https://github.com/choosehappy/PatchSorter/) - A tool for rapidly labeling objects using deep learning feature embedding.
 - [PathProfiler](https://github.com/MaryamHaghighat/PathProfiler/) - Quality assessment of histopathology WSI cohorts.
 - [PyHIST](https://github.com/manuel-munoz-aguirre/PyHIST/) - Histological image segmentation tool.
