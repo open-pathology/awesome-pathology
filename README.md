@@ -185,6 +185,7 @@
 - [PAIP2021](https://paip2021.grand-challenge.org/) - Perineural invasion in multiple organ cancer.
 - [PAIP2023](https://2023paip.grand-challenge.org/) - Tumor cellularity prediction in pancreatic cancer and colon cancer.
 - [PANDA](https://www.kaggle.com/competitions/prostate-cancer-grade-assessment/) - Prostate cANcer graDe Assessment.
+- [PUMA](https://puma.grand-challenge.org/) - Panoptic segmentation of nUclei and tissue in MelanomA.
 - [SegPC](https://segpc-2021.grand-challenge.org/) - Segmentation of multiple myeloma in Plasma Cells.
 - [TIGER](https://tiger.grand-challenge.org/) - Fully automated assessment of tumor-infiltrating lymphocytes (TILs) in H&E breast cancer slides.
 - [TUPAC16](https://tupac.grand-challenge.org/) - TUmor Proliferation Assessment.
