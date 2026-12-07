@@ -60,6 +60,7 @@
 - [PathoROB](https://github.com/bifold-pathomics/PathoROB/) - Benchmark for the robustness of pathology foundation models to medical center differences.
 - [Slideflow](https://slideflow.dev/) - Python package that provides a unified API for building and testing deep learning models for histopathology.
 - [THUNDER](https://github.com/MICS-Lab/thunder/) - Tile-level benchmark for histopathology foundation models.
+- [torchmil](https://github.com/Franblueee/torchmil/) - Deep multiple instance learning library for PyTorch.
 - [Trident](https://github.com/mahmoodlab/TRIDENT/) - Toolkit for large-scale WSI processing.
 
 ### Model
