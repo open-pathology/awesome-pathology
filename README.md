@@ -115,6 +115,7 @@
 - [H-optimus-0](https://huggingface.co/bioptimus/H-optimus-0/) - Foundation model for histology trained on more than 500,000 WSIs.
 - [H-optimus-1](https://huggingface.co/bioptimus/H-optimus-1/) - Foundation model for histology trained on more than 1 million WSIs.
 - [KEEP](https://github.com/MAGIC-AI4Med/KEEP/) - A Knowledge-enhanced pathology vision-language foundation model for cancer diagnosis.
+- [LAMMI-Pathology](https://huggingface.co/datasets/Hoyant-Su/LAMMI) - Tool-centric bottom-up LVLM-agent framework and benchmark dataset for molecularly informed computational pathology (AAAI 2027 Oral, [Paper](https://arxiv.org/abs/2602.18773)).
 - [MUSK](https://github.com/lilab-stanford/MUSK/) - A vision-language foundation model for precision oncology.
 - [OpenMidnight](https://github.com/MedARC-AI/OpenMidnight/) - Fully open-source replication of the Midnight pathology foundation model.
 - [PathDino](https://kimialabmayo.github.io/PathDino-Page/) - Rotation-agnostic image representation learning for digital pathology.
